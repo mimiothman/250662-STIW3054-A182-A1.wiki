@@ -3,7 +3,7 @@
 
 Class Diagram
 
-![image](https://user-images.githubusercontent.com/37438543/54066542-ac87e880-426c-11e9-888f-68eb71c17663.png)
+![image](https://user-images.githubusercontent.com/37438543/54067155-93386980-4277-11e9-8016-87d0066865d2.png)
 
 Output
 
